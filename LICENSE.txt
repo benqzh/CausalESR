@@ -1,0 +1,74 @@
+BUSINESS SOURCE LICENSE AGREEMENT (Variation 1.1)
+
+Copyright (c) 2026, Zhang Benqian (zbq@qlu.edu.cn), Qilu University of Technology.
+All rights reserved.
+
+This license governs the use of the "CausalESR" software package and its associated
+source code, documentation, and binaries (collectively, the "Software").
+
+---
+
+1. GRANT OF RIGHTS (Free of Charge)
+
+   The Licensor hereby grants you a non-exclusive, worldwide, royalty-free license
+   to use, copy, modify, and distribute the Software solely for the following
+   Non-Commercial Purposes:
+
+   a) Personal learning, academic research, and private study;
+   b) Non-production testing, debugging, and quality assurance (e.g., staging,
+      development, or demo environments that do not serve live end-users or process
+      real production data);
+   c) Internal review and evaluation to determine whether to obtain a Commercial License.
+
+2. PROHIBITED USES (Require Commercial License)
+
+   ANY USE OF THE SOFTWARE IN A PRODUCTION ENVIRONMENT OR FOR COMMERCIAL PROFIT
+   IS STRICTLY PROHIBITED WITHOUT A SEPARATE COMMERCIAL LICENSE AGREEMENT
+   SIGNED BY THE LICENSOR.
+
+   "Production Environment" means any deployment where the Software:
+   - Processes live, real-world building energy data for operational decision-making;
+   - Serves as part of a business-critical system that supports ongoing enterprise
+     activities; or
+   - Is exposed to end-users (internal or external) as a live service.
+
+   "Commercial Profit" means any use intended for or directed toward:
+   - Monetary compensation, revenue generation, or commercial advantage;
+   - Internal cost-saving calculations used for business reporting or client
+     deliverables; or
+   - Integration into a product or service offered for sale or subscription.
+
+3. COMMERCIAL LICENSE
+
+   To obtain a Commercial License that permits Production or Commercial use, please
+   contact the Licensor at:
+
+   Email: zbq@qlu.edu.cn
+   Phone: 13969006053
+
+   The Commercial License may include:
+   - Per-seat, per-deployment, or enterprise-wide pricing;
+   - Technical support and maintenance commitments;
+   - Warranty disclaimers and indemnification terms tailored to your use case.
+
+4. CHANGE DATE (Optional Grace Period)
+
+   The Licensor may designate a "Change Date" (e.g., January 1, 2099) after which
+   this Software will automatically be governed by the GNU General Public License
+   version 3 (GPLv3) or a permissive license (e.g., MIT) at the Licensor's sole
+   discretion. Until that Change Date, this Business Source License applies strictly.
+
+5. DISCLAIMER OF WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+6. GOVERNING LAW
+
+   This Agreement shall be governed by the laws of the People's Republic of China,
+   without regard to its conflict of law provisions.

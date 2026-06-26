@@ -1,0 +1,11 @@
+Package: CausalESR
+Title: Causal Inference Based Energy Saving Rate Estimation
+Version: 1.0.0
+Authors@R: person("Benqian", "Zhang", email = "zbq@qlu.edu.cn", role = c("aut", "cre"))
+Description: Implements the causal inference algorithm for building energy saving rate evaluation described in the patent application(CN202411947392). It estimates counterfactual energy consumption using observational data and computes the energy saving rate free from confounding.
+Depends: R (>= 3.5)
+Imports: stats, ggplot2
+Suggests: ranger
+License: Commercial + file LICENSE
+Encoding: UTF-8
+LazyData: true
